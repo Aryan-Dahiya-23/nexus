@@ -152,6 +152,8 @@ npm run test:syntax --prefix server
 
 ## API and health checks
 
+Use [Verify real-time chat](docs/chat-checks.md) to check session cookies, room membership and message delivery across two browsers.
+
 The backend exposes:
 
 - `GET /health/live` — process liveness; returns `200` when the server is running.
